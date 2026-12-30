@@ -1,0 +1,126 @@
+{
+  "correct": [
+    {
+      "path": "dataset/test/apple/apple_0000.jpg",
+      "true": "apple",
+      "pred": "apple",
+      "confidence": 0.9485,
+      "top3": [
+        {
+          "class": "apple",
+          "score": 0.9485
+        },
+        {
+          "class": "strawberry",
+          "score": 0.0179
+        },
+        {
+          "class": "orange",
+          "score": 0.0136
+        }
+      ]
+    },
+    {
+      "path": "dataset/test/apple/apple_0001.jpg",
+      "true": "apple",
+      "pred": "apple",
+      "confidence": 0.7321,
+      "top3": [
+        {
+          "class": "apple",
+          "score": 0.7321
+        },
+        {
+          "class": "grape",
+          "score": 0.2174
+        },
+        {
+          "class": "orange",
+          "score": 0.031
+        }
+      ]
+    },
+    {
+      "path": "dataset/test/apple/apple_0002.jpg",
+      "true": "apple",
+      "pred": "apple",
+      "confidence": 0.9571,
+      "top3": [
+        {
+          "class": "apple",
+          "score": 0.9571
+        },
+        {
+          "class": "orange",
+          "score": 0.0182
+        },
+        {
+          "class": "grape",
+          "score": 0.0097
+        }
+      ]
+    },
+    {
+      "path": "dataset/test/apple/apple_0003.jpg",
+      "true": "apple",
+      "pred": "apple",
+      "confidence": 0.9742,
+      "top3": [
+        {
+          "class": "apple",
+          "score": 0.9742
+        },
+        {
+          "class": "strawberry",
+          "score": 0.01
+        },
+        {
+          "class": "orange",
+          "score": 0.0072
+        }
+      ]
+    },
+    {
+      "path": "dataset/test/apple/apple_0004.jpg",
+      "true": "apple",
+      "pred": "apple",
+      "confidence": 0.9507,
+      "top3": [
+        {
+          "class": "apple",
+          "score": 0.9507
+        },
+        {
+          "class": "strawberry",
+          "score": 0.0254
+        },
+        {
+          "class": "grape",
+          "score": 0.0112
+        }
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "path": "dataset/test/apple/apple_0012.jpg",
+      "true": "apple",
+      "pred": "strawberry",
+      "confidence": 0.4048,
+      "top3": [
+        {
+          "class": "strawberry",
+          "score": 0.4048
+        },
+        {
+          "class": "grape",
+          "score": 0.2252
+        },
+        {
+          "class": "orange",
+          "score": 0.1898
+        }
+      ]
+    }
+  ]
+}
