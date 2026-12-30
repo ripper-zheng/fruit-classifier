@@ -1,0 +1,14 @@
+# 水果图像识别项目依赖
+# 训练/推理环境：Python 3.10+（本课程使用 3.13）
+# 安装：pip install -r requirements.txt
+# CPU 版 PyTorch 建议用官方 CPU 源：
+#   pip install torch torchvision --index-url https://download.pytorch.org/whl/cpu
+
+torch>=2.2.0
+torchvision>=0.17.0
+numpy>=2.1.0
+Pillow>=10.0.0
+scikit-learn>=1.4.0
+matplotlib>=3.8.0
+tensorboard>=2.16.0
+Flask>=3.0.0
