@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>水果图像识别系统</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <h1>水果图像识别系统</h1>
+      <p class="sub">基于 PyTorch ResNet18 迁移学习 · 实时图像分类演示</p>
+      <div class="status" id="statusBar">
+        <span class="dot" id="statusDot"></span>
+        <span id="statusText">正在检查模型状态…</span>
+      </div>
+    </header>
+
+    <main>
+      <section class="panel upload-panel">
+        <h2>上传图片</h2>
+        <div class="dropzone" id="dropzone">
+          <input type="file" id="fileInput" accept="image/jpeg,image/png,image/webp,image/bmp" hidden>
+          <p>点击选择图片，或拖拽到此处</p>
+          <p class="hint">支持 JPG / PNG / WEBP / BMP，单文件不超过 10 MB</p>
+        </div>
+        <div class="preview" id="previewBox" hidden>
+          <img id="previewImg" alt="待预测图片预览">
+          <p class="file-meta" id="fileMeta"></p>
+        </div>
+        <div class="actions">
+          <button id="predictBtn" disabled>开始识别</button>
+          <button id="resetBtn" class="ghost" disabled>重新选择</button>
+        </div>
+        <p class="msg" id="msg"></p>
+      </section>
+
+      <section class="panel result-panel">
+        <h2>识别结果</h2>
+        <div id="resultEmpty" class="empty">上传图片后，识别结果将显示在这里</div>
+        <div id="resultBox" hidden>
+          <div class="primary">
+            <div class="label">预测类别</div>
+            <div class="value" id="predName">—</div>
+            <div class="en" id="predClass">—</div>
+          </div>
+          <div class="metrics">
+            <div><span>置信度</span><strong id="confidence">—</strong></div>
+            <div><span>推理耗时</span><strong id="elapsed">—</strong></div>
+            <div><span>当前模型</span><strong id="modelName">—</strong></div>
+          </div>
+          <div class="top3">
+            <div class="label">Top-3 预测</div>
+            <div id="top3List"></div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>深度学习案例 · 水果图像识别 · ResNet18 迁移学习</footer>
+  </div>
+  <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
